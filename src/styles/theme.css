@@ -1,0 +1,28 @@
+@theme {
+  /* Identidade Visual - Deep Ocean & Slate */
+  --color-brand-primary: #0f172a;
+  --color-brand-secondary: #64748b;
+  --color-brand-action: #0ea5e9;
+  --color-brand-accent: #f8fafc;
+
+  /* Estados */
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #0ea5e9;
+
+  /* Superfícies */
+  --color-surface-bg: #fcfcfd;
+  --color-surface-white: #ffffff;
+  --color-surface-hover: #f8fafc;
+  --color-surface-border: #f1f5f9;
+
+  /* Tipografia */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Sombras Sênior */
+  --shadow-premium: 0 1px 3px 0 rgb(0 0 0 / 0.02), 0 1px 2px -1px rgb(0 0 0 / 0.03);
+  --shadow-card: 0 10px 15px -3px rgb(0 0 0 / 0.01), 0 4px 6px -4px rgb(0 0 0 / 0.02);
+  --shadow-lift: 0 20px 25px -5px rgb(0 0 0 / 0.05), 0 8px 10px -6px rgb(0 0 0 / 0.02);
+}
